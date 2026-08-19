@@ -5,20 +5,20 @@
 class Downcosts < Formula
   desc "Cloud cost scanner: credentials and scan data never leave your machine"
   homepage "https://downcosts.com"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/downcosts/downcosts-dist/releases/download/v0.1.0/downcosts_0.1.0_darwin_amd64.tar.gz"
-      sha256 "f37867816fa2d5d4abc282d28bd95ffa6e24fa3cac6c9d2471d5e4b5976be710"
+      url "https://github.com/downcosts/downcosts-dist/releases/download/v0.1.1/downcosts_0.1.1_darwin_amd64.tar.gz"
+      sha256 "38590fc0108a9362632633db40bb33896b68493685a80c05f9e56af0e2c05b47"
 
       define_method(:install) do
         bin.install "downcosts"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/downcosts/downcosts-dist/releases/download/v0.1.0/downcosts_0.1.0_darwin_arm64.tar.gz"
-      sha256 "ba714ee9263d404cdc045e72e86076511bdc9b68db64deca91038cf2143599f6"
+      url "https://github.com/downcosts/downcosts-dist/releases/download/v0.1.1/downcosts_0.1.1_darwin_arm64.tar.gz"
+      sha256 "35baec8d9d0fd828e548e157a5595a3df82349d5484f6d763d64d0b76862fadc"
 
       define_method(:install) do
         bin.install "downcosts"
@@ -28,15 +28,15 @@ class Downcosts < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/downcosts/downcosts-dist/releases/download/v0.1.0/downcosts_0.1.0_linux_amd64.tar.gz"
-      sha256 "a0a6ac2f3c0e15e428a7a6ba605f5c5afc768071b6e7c28f939f87b33d340bdb"
+      url "https://github.com/downcosts/downcosts-dist/releases/download/v0.1.1/downcosts_0.1.1_linux_amd64.tar.gz"
+      sha256 "56f04ed7a4367892f62193838a6a1dd3eb6bde200bf973565aded32641c82097"
       define_method(:install) do
         bin.install "downcosts"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/downcosts/downcosts-dist/releases/download/v0.1.0/downcosts_0.1.0_linux_arm64.tar.gz"
-      sha256 "0aa80d9352ba2e49a83de0a78c6dd579e04a1be812adf887538644e81a5eb011"
+      url "https://github.com/downcosts/downcosts-dist/releases/download/v0.1.1/downcosts_0.1.1_linux_arm64.tar.gz"
+      sha256 "64c5e486bdacbd8260f849e534603df3442fc9ffb892e6be1dfe546b9bf83d22"
       define_method(:install) do
         bin.install "downcosts"
       end
